@@ -351,7 +351,7 @@ footer span {
         <div class="tag">AWS CLOUD & DEVOPS ENGINEER</div>
 
         <h1>Hello, I'm<br>
-            <span>Vamshi Mangalarap</span>
+            <span>Vamshi Mangalarapu</span>
         </h1>
 
         <h2>Building & Automating Cloud Infrastructure</h2>
