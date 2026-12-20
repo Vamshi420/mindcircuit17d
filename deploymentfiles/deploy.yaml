@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: vamshi-project
-          image: vamshi567/sanjay1-project:1
+          image: vamshi567/sanjay1-project:5
           ports:
             - containerPort: 8080
 ---
