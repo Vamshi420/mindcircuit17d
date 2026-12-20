@@ -219,7 +219,7 @@ footer {
 
 <section class="contact" id="contact">
     <h2>Contact Me</h2>
-    <p>Email: mangal​arapuvamshi56@gmail.com</p>
+    <p>Email: mangalarapuvamshi56@gmail.com</p>
     <p>Location: Hyderabad, Telangana</p>
     <p>LinkedIn: linkedin.com/in/vamshi-mangalarapu</p>
 </section>
