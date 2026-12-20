@@ -6,7 +6,7 @@ cat > index.html <<'EOF'
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Vamshi Mangalarapu - AWS Cloud and DevOps Engineer Portfolio">
-<title>Vamshi Mangalarapu | AWS DevOps Engineer</title>
+<title>Vamshi Mangalarap | AWS DevOps Engineer</title>
 
 <style>
 :root {
@@ -351,7 +351,7 @@ footer span {
         <div class="tag">AWS CLOUD & DEVOPS ENGINEER</div>
 
         <h1>Hello, I'm<br>
-            <span>Vamshi Mangalarapu</span>
+            <span>Vamshi Mangalarap</span>
         </h1>
 
         <h2>Building & Automating Cloud Infrastructure</h2>
