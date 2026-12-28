@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
         - name: vamshi-project
-          image: vamshi567/tcs-project: 13
+          image: vamshi567/wipro-project
           ports:
             - containerPort: 8080
 ---
